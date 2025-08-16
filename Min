@@ -1,0 +1,5 @@
+#min()
+
+tup=(12,22,33,3)
+
+print(min(tup))
